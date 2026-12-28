@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keepclassmembers class com.aiscreen.assistant.domain.** { *; }
+-keep class com.google.mlkit.** { *; }
+-dontwarn com.google.mlkit.**
